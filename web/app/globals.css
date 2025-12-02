@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-sand-50 text-ink-900 font-body antialiased;
+}
+
+.prose-math h2 {
+  @apply font-display text-3xl md:text-4xl text-ink-700 tracking-tight;
+}
+
+.prose-math h3 {
+  @apply font-display text-2xl text-ink-600;
+}
+
+.prose-math p {
+  @apply text-lg leading-relaxed;
+}
+
+.prose-math a {
+  @apply text-teal-600 underline decoration-dashed decoration-amber-400 hover:text-teal-700;
+}
+
+.grid-slate {
+  background-image: radial-gradient(circle at 1px 1px, theme("colors.ink.100") 1px, transparent 0);
+  background-size: 40px 40px;
+}

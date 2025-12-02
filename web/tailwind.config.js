@@ -1,0 +1,68 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./lib/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      fontFamily: {
+        display: ["'Playfair Display'", "serif"],
+        body: ["'Inter'", "sans-serif"],
+        mono: ["'Fira Code'", "monospace"],
+      },
+      colors: {
+        ink: {
+          50: "#f2f5ff",
+          100: "#e3e9ff",
+          200: "#c7d4ff",
+          300: "#9eb1ff",
+          400: "#6e85ff",
+          500: "#4358ff",
+          600: "#2b38e6",
+          700: "#1f2cb3",
+          800: "#1e2790",
+          900: "#1f266f",
+        },
+        sand: {
+          50: "#faf7f2",
+          100: "#f1ebe0",
+          200: "#e2d3b9",
+          300: "#cfb48a",
+          400: "#c19b66",
+          500: "#a97945",
+          600: "#8a5a30",
+          700: "#6c4224",
+          800: "#4d2c19",
+          900: "#321d11",
+        },
+        teal: {
+          50: "#ebfaf7",
+          100: "#c4f0e5",
+          200: "#92dfce",
+          300: "#5bc5b2",
+          400: "#32ab9a",
+          500: "#218f80",
+          600: "#1a7166",
+          700: "#175953",
+          800: "#154643",
+          900: "#123a37",
+        },
+        amber: {
+          50: "#fff9ec",
+          100: "#ffedc5",
+          200: "#ffd98a",
+          300: "#ffc04d",
+          400: "#ffa51b",
+          500: "#f68607",
+          600: "#d06004",
+          700: "#a94307",
+          800: "#84330b",
+          900: "#6b2a0c",
+        },
+      },
+    },
+  },
+  plugins: [],
+}
